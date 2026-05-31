@@ -1,0 +1,5 @@
+/* App.jsx specific styles */
+.app {
+  display: flex;
+  flex-direction: column;
+}
