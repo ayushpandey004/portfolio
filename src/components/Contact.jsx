@@ -61,7 +61,7 @@ const Contact = ({ addReview }) => {
               <h3>GitHub</h3>
               <p>@ayushpandey004</p>
             </a>
-            <a href="https://linkedin.com/in/ayushpandey" target="_blank" rel="noreferrer" className="contact-card glass">
+            <a href="https://www.linkedin.com/in/ayush-pandey-dev/" target="_blank" rel="noreferrer" className="contact-card glass">
               <h3>LinkedIn</h3>
               <p>Ayush Pandey</p>
             </a>
