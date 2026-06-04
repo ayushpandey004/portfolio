@@ -64,5 +64,39 @@ export const projects = [
       challenges: "React's state updates can sometimes experience lag during high-frequency interval events. Binding snake coordinate updates directly to standard component state resulted in occasional input latency. To solve this, I decoupled the movement engine by utilizing React useRefs to keep track of snake vectors and grid grids directly, invoking state updates only when rendering scoreboard points or when a game-over state is reached.",
       extendedTech: ["React 19", "Framer Motion", "CSS Grid", "Web Audio API", "LocalStorage", "Lucide Icons"]
     }
+  },
+  {
+  id: 3,
+  title: "Figma Design to React Website",
+  description: "A pixel-perfect React implementation of a modern Figma landing page with responsive layouts, reusable components, and clean UI design.",
+  image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+  technologies: ["React.js", "Vite", "CSS3", "Responsive Design"],
+  githubLink: "https://github.com/ayushpandey004/figma-project",
+  liveLink: "https://figma-project-seven-nu.vercel.app/",
+  featured: true,
+  details: {
+    overview: "This project is a front-end implementation of a professionally designed Figma landing page. The website was developed using React and Vite with a strong focus on matching the original design, maintaining responsiveness across devices, and creating reusable UI components. The project demonstrates modern front-end development practices and attention to design details such as typography, spacing, layout structure, and visual hierarchy.",
+    
+    features: [
+      "Pixel-Perfect Design: Closely matches the provided Figma design specifications.",
+      "Responsive Layout: Optimized for desktop, tablet, and mobile devices.",
+      "Reusable Components: Built using modular React components for maintainability.",
+      "Modern UI Sections: Includes Hero, About, Services, Testimonials, Newsletter, and Footer sections.",
+      "Clean Styling: Consistent typography, spacing, colors, and visual elements throughout the website."
+    ],
+
+    challenges: "The biggest challenge was translating a detailed Figma design into a fully responsive React application while preserving the visual accuracy of the original design. Positioning decorative elements, customer avatars, custom layouts, and maintaining responsiveness across multiple screen sizes required careful use of Flexbox, CSS positioning, and component structuring. The project also involved optimizing layouts to ensure a consistent user experience on all devices.",
+
+    extendedTech: [
+      "React 19",
+      "Vite",
+      "CSS3",
+      "Flexbox",
+      "Responsive Design",
+      "Component-Based Architecture",
+      "Git",
+      "Vercel"
+    ]
   }
+}
 ];
